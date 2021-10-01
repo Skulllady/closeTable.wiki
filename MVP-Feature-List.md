@@ -16,3 +16,6 @@
 * Logged in users can delete any reservations made
 * Logged in users can update reservations, as long as there's availability
 
+## 5. Search
+* Users can search for restaurants using search criteria restaurant name or location
+* Users can search for restaurants near them
