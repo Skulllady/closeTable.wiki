@@ -7,5 +7,11 @@
 
 ## 2. Hosted on Heroku
 ## 3. Reviews
-* Logged in users can create reviews/ratings on any restaurant 
-* Logged in users can edit/delete their review and rating on their restaurant 
+* Logged in users can create reviews and ratings on any restaurant 
+* Logged in users can edit/delete their reviews and ratings left on restaurants
+
+## 4. Reservations
+* Logged in users can view their reservations on their profile
+* Logged in users can create reservations to any restaurant, based off on availability
+* Logged in users can delete any reservations made
+* Logged in users can update reservations, as long as there's availability
