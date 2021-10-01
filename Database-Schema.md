@@ -34,6 +34,8 @@
 | phoneNumber      | varchar      | not null              |
 | hoursOfOperation | varchar      | not null              |
 | pricing          | varchar      | not null              |
+| menu             | varchar      | not null              |
+| image            | varchar      | not null              |
 | cuisine          | varchar      | not null              |
 | description      | varchar      | not null              |
 | diningOption     | varchar      | not null              |
