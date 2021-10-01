@@ -31,6 +31,8 @@
 | id               | integer      | not null, primary key |
 | name             | varchar      | not null              |
 | address          | varchar      | not null              |
+| latitude         | float        | not null              |
+| longitude        | float        | not null              |
 | phoneNumber      | varchar      | not null              |
 | hoursOfOperation | varchar      | not null              |
 | pricing          | varchar      | not null              |
