@@ -1,3 +1,4 @@
 # Welcome to the CloseTable wiki!
 
 ## [User Stories](https://github.com/Skulllady/closeTable/wiki/User-Stories)
+## [MVP Feature List](https://github.com/Skulllady/closeTable/wiki/MVP-Feature-List)
