@@ -11,7 +11,8 @@
 * Logged in users can edit/delete their reviews and ratings left on restaurants
 
 ## 4. Reservations
-* Logged in users can view their reservations on their profile
+* Logged in users can view their current and past reservations on their profile
 * Logged in users can create reservations to any restaurant, based off on availability
 * Logged in users can delete any reservations made
 * Logged in users can update reservations, as long as there's availability
+
