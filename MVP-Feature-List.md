@@ -19,3 +19,9 @@
 ## 5. Search
 * Users can search for restaurants using search criteria restaurant name or location
 * Users can search for restaurants near them
+
+## 6. Reviews
+* Logged in users can view all reviews/ratings for a given restaurant
+* Logged in users can create a review and leave a rating for each restaurant
+* Logged in users can edit their review/rating
+* Logged in users can delete their review/rating
