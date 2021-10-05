@@ -14,19 +14,17 @@ This Page displays a sign up form
 ## Home Page
 ### `/`
 The home page displays a search bar and an array of restaurants, separated by sections.
-* `GET /`
-* `GET /restaurants/:id`
-* `GET /restaurants/section`
 
-## Restaurant Page
+## Individual Restaurant Page
 ### `/restaurants/:id`
 An individual restaurant's page displays information about the said restaurant, including name, location, phone number, reservation availability, price level, rating, and reviews. 
 * `GET /restuarants/:id`
-* `POST /restaurants/:id/reviews`
+* `POST /restaurants/:id/review`
 * `POST /restaurants/:id/reservation`
 
 ## User Page
 ### `/user/:id`
+A user's page, allows them to check on any reservations made, and track all previous reservations, as well as details of the user's account.
 * `GET /user/:id`
 
 ### 
