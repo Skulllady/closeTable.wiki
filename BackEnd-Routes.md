@@ -1,12 +1,14 @@
 # Back-End Routes
 
+
 ## Users
  - POST `/api/users`   ⇒ allows user to create a new account and sign up
+
 
 ## Restaurant Listings
  - GET `/api/restaurants/` ⇒ allows user to view all restaurants listed
  - GET `/api/restaurants/:id`  ⇒ allows user to view a specific restaurant
- - GET `/api/search`  ⇒ allows user to search for a restaurant and can view a list of results
+
 
 ## Reservations
  - GET `/api/reservations`  ⇒ allows user to view all their reservations
