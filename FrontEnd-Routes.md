@@ -17,7 +17,7 @@ The home page displays a search bar and an array of restaurants, separated by se
 
 ## Individual Restaurant Page
 ### `/restaurants/:id`
-An individual restaurant's page displays information about the said restaurant, including name, location, phone number, reservation availability, price level, rating, and reviews. 
+An individual restaurant's page displays information about the said restaurant, including name, location, phone number, reservation availability, price level, rating, and reviews. The main sections include `Overview, Photos, Menu, Reviews, Twitter?`
 * `GET /restuarants/:id`
 * `POST /restaurants/:id/review`
 * `POST /restaurants/:id/reservation`
