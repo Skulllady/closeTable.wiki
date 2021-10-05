@@ -1,13 +1,32 @@
 # FrontEnd Routes
 
-### Splash Page
-'GET /login and /signup'
-* Log In/Sign Up page
+## Splash Page
+### `/login`
+This Page displays a login form
+* `GET /login`
+* `POST /sign-up`
 
-### Home Page
-'GET /'
-* Home page displays search bar and restaurants, separated by sections
+### `/sign-up`
+This Page displays a sign up form
+* `GET /sign-up`
+* `POST /sign-up`
 
-### User Page
-'GET /user/:id'
-* User Page 
+## Home Page
+### `/`
+The home page displays a search bar and an array of restaurants, separated by sections.
+* `GET /`
+* `GET /restaurants/:id`
+* `GET /restaurants/section`
+
+## Restaurant Page
+### `/restaurants/:id`
+An individual restaurant's page displays information about the said restaurant, including name, location, phone number, reservation availability, price level, rating, and reviews. 
+* `GET /restuarants/:id`
+* `POST /restaurants/:id/reviews`
+* `POST /restaurants/:id/reservation`
+
+## User Page
+### `/user/:id`
+* `GET /user/:id`
+
+### 
