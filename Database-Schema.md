@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/24822233/137322786-571774c3-a65f-4d0a-b294-c16c555b64af.png)
+![](https://user-images.githubusercontent.com/24822233/137323741-c709a9de-c153-4c25-b539-6e5967b4fa57.png)
 
 ## Main Features
 
