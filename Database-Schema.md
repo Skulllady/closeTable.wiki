@@ -1,4 +1,4 @@
-![](https://github.com/Skulllady/closeTable/blob/main/frontend/public/images/databaseSchema.PNG)
+![](https://user-images.githubusercontent.com/24822233/137322786-571774c3-a65f-4d0a-b294-c16c555b64af.png)
 
 ## Main Features
 
