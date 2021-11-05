@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/74742629/140443696-fb4b5b14-201a-41c3-954f-3969f30d6c64.png)
+![](https://user-images.githubusercontent.com/24822233/137322786-571774c3-a65f-4d0a-b294-c16c555b64af.png)
 ## Main Features
 
 ### Users
@@ -7,6 +7,7 @@
 | id                | integer      | not null, primary key |
 | username          | varchar(50)  | not null, unique      |
 | email             | varchar(255) | not null, unique      |
+| profilePhoto      | varchar(255) | not null, unique      |
 | hashedPassword    | varchar      | not null              |
 | createdAt         | timestamp    | not null              |
 | updatedAt         | timestamp    | not null              |
@@ -23,7 +24,7 @@
 | createdAt      | timestamp    | not null              |
 | updatedAt      | timestamp    | not null              |
 
-### Products
+### Restaurants
 | column           | data type    | details               |
 |------------------|--------------|-----------------------|
 | id               | integer      | not null, primary key |
